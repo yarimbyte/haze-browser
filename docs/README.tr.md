@@ -2,7 +2,7 @@
 
 [🇬🇧 English](../README.md)
 
-Asistanınız internetten bir şeye baksın istiyorsunuz ama mailinizin ve bankanızın açık olduğu tarayıcıda değil. Bu proje ona ayrı ve boş bir tarayıcı verir, geriye yalnızca metni getirir.
+Yapay zekâ asistanı web sayfalarını ayrı, temiz bir tarayıcı oturumunda okur.
 
 > 🗺️ **Planlanıyor: burada henüz kod yok.**
 

@@ -2,7 +2,7 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-You want your assistant to look something up, but not in the browser where your mail and bank are open. This gives it a separate, empty one and hands back only the text.
+Lets an AI assistant read web pages in a separate, clean browser session.
 
 > 🗺️ **Planned: there is no code here yet.**
 
