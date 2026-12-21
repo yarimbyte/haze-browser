@@ -2,8 +2,6 @@
 
 [🇬🇧 English](../README.md)
 
-**Yapay zekâ asistanınız web sayfalarını sizi tanımayan temiz bir tarayıcıda okur.**
-
 Asistanınız internetten bir şeye baksın istiyorsunuz ama mailinizin ve bankanızın açık olduğu tarayıcıda değil. Bu proje ona ayrı ve boş bir tarayıcı verir, geriye yalnızca metni getirir.
 
 > 🗺️ **Planlanıyor: burada henüz kod yok.**

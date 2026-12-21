@@ -2,8 +2,6 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-**Lets your AI assistant read web pages in a clean browser that knows nothing about you.**
-
 You want your assistant to look something up, but not in the browser where your mail and bank are open. This gives it a separate, empty one and hands back only the text.
 
 > 🗺️ **Planned: there is no code here yet.**
